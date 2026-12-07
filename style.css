@@ -57,11 +57,11 @@ a{text-decoration:none;color:inherit}
 @keyframes codefloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
 @keyframes blink{50%{opacity:0}}
 .signature{margin-top:30px;display:inline-block}
-.sig-name{font:700 37px Caveat,"Segoe Script",cursive;color:#fff;line-height:1}
+.sig-name{font:400 56px "Herr Von Muellerhoff","Segoe Script",cursive;color:#fff;line-height:1.05;letter-spacing:.01em}
 .sig-name em{font-style:normal;color:var(--blue)}
-.sig-stroke{display:block;width:190px;height:11px;margin-top:-2px;overflow:visible}
-.sig-stroke path{fill:none;stroke:var(--blue);stroke-width:2;stroke-linecap:round;opacity:.75}
-.footer-sign .sig-name{font-size:20px;font-weight:700;vertical-align:-3px;margin-left:3px}
+
+
+.footer-sign .sig-name{font-size:30px;font-weight:400;vertical-align:-6px;margin-left:4px}
 .floating-card{position:absolute;background:rgba(7,13,21,.84);border:1px solid rgba(91,157,205,.17);backdrop-filter:blur(12px);border-radius:8px;box-shadow:0 15px 35px rgba(0,0,0,.3);z-index:3}
 .card-code{left:0;top:120px;padding:15px 18px;color:#80b9db;font:10px/1.7 "Space Mono"}.card-code .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#39c7ff;margin-right:8px}.card-code code{display:block;margin-top:7px;color:#b8e5ff}
 .card-status{right:0;top:104px;padding:12px 15px;display:flex;gap:10px;align-items:center}.status-icon{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:rgba(44,213,151,.1);color:#4be6ac;font-weight:800}.card-status small,.card-data small{display:block;color:#657c91;font:7px "Space Mono";letter-spacing:.1em}.card-status strong{font:9px "Space Mono";color:#d9f9ed}
@@ -117,7 +117,7 @@ footer{height:85px;border-top:1px solid var(--line);display:flex;align-items:cen
   .kicker{font-size:9px;line-height:1.8;letter-spacing:.13em;margin-bottom:12px}
   .hero h1{font-size:clamp(42px,13.4vw,56px);margin-bottom:22px}
   .hero-text{font-size:14px;line-height:1.75}
-  .signature{margin-top:24px}.sig-name{font-size:33px}.sig-stroke{width:170px;margin-left:auto;margin-right:auto}
+  .signature{margin-top:24px}.sig-name{font-size:48px}
   .hero-actions{flex-wrap:wrap;gap:10px;margin-top:26px}.btn{flex:1 1 150px;justify-content:center;min-height:48px;padding:14px 16px}
   .hero-meta{flex-wrap:wrap;gap:8px 18px;margin-top:30px}
   .hero-visual{height:auto;padding:46px 0}
@@ -140,3 +140,7 @@ footer{height:85px;border-top:1px solid var(--line);display:flex;align-items:cen
   .contact-links a i{grid-column:2;grid-row:1/3;align-self:center}.contact-links a:hover{padding-left:0}
   footer{padding:0 5vw;height:72px}.footer-status{display:none}
 }
+.project-more{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .35s ease,opacity .3s ease}.project-more>div{overflow:hidden}.project-more.open{grid-template-rows:1fr;opacity:1}.project-more ul{list-style:none;max-width:620px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:9px}.project-more li{position:relative;padding-left:16px;color:#93a3b3;font-size:12px;line-height:1.7}.project-more li:before{content:"";position:absolute;left:0;top:.75em;width:6px;height:1px;background:#2eafff}
+.project-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:23px}.project-actions .project-link{margin-top:0}.project-toggle{display:inline-flex;align-items:center;gap:8px;background:none;border:1px solid rgba(64,174,255,.28);border-radius:6px;padding:7px 12px;color:#9fd6ff;font-family:inherit;font-size:11px;font-weight:700;cursor:pointer;transition:.2s}.project-toggle:hover{border-color:#2eafff;color:#fff}.project-toggle span{color:#2eafff;font-size:14px;line-height:1;transition:transform .3s}.project-toggle[aria-expanded="true"] span{transform:rotate(45deg)}
+@media(max-width:580px){.project-toggle{min-height:44px}.project-more li{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.project-more,.project-toggle span{transition:none}}

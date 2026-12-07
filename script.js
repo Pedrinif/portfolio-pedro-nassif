@@ -27,3 +27,15 @@ document.querySelectorAll('.skill-card, .project-card').forEach(card => {
   });
   card.addEventListener('pointerleave', () => card.style.background = '');
 });
+
+// "Ver mais" nos projetos.
+document.querySelectorAll('.project-toggle').forEach(btn => {
+  const panel = document.getElementById(btn.getAttribute('aria-controls'));
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(open));
+    panel.classList.toggle('open', open);
+    panel.inert = !open;
+    btn.firstChild.textContent = open ? 'Ver menos ' : 'Ver mais ';
+  });
+});

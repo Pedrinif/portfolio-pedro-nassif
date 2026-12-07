@@ -8,7 +8,7 @@
   <link rel="icon" href="assets/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -35,16 +35,13 @@
       <div class="hero-copy">
         <div class="eyebrow"><span class="pulse"></span> DISPONÍVEL PARA OPORTUNIDADES</div>
         <p class="kicker">ENGENHARIA DA COMPUTAÇÃO · DADOS · SOFTWARE</p>
-        <h1>Transformo<br><span class="gradient">dados em soluções.</span></h1>
+        <h1>Portfólio<br><span class="gradient">pedro.dev</span></h1>
         <p class="hero-text">
           Estudante de Engenharia da Computação que constrói sistemas de ponta a ponta —
           do backend e das APIs à infraestrutura e aos dados que eles geram.
         </p>
         <div class="signature">
-          <span class="sig-name">Pedro <em>Lauria Nassif</em></span>
-          <svg class="sig-stroke" viewBox="0 0 220 12" aria-hidden="true" focusable="false">
-            <path d="M2 8 C 45 1, 90 11, 132 5 S 198 2, 218 6" />
-          </svg>
+          <span class="sig-name">Pedro Lauria <em>Nassif</em></span>
         </div>
         <div class="hero-actions">
           <a class="btn primary" href="#projetos">Explorar projetos <span>↗</span></a>
@@ -175,7 +172,20 @@
             <h3>SeuValet</h3>
             <p>Plataforma voltada à otimização da operação de valets, conectando fluxo de veículos, notificações e pagamentos em uma experiência digital.</p>
             <div class="project-tech"><span>Python</span><span>Flask</span><span>SQL</span><span>JavaScript</span><span>Docker</span><span>Stripe</span></div>
-            <a class="project-link" href="https://seuvalet.com" target="_blank" rel="noopener">Visitar projeto <span>↗</span></a>
+            <div class="project-more" id="more-01" inert>
+              <div>
+                <ul>
+                  <li>O cliente pede o carro pelo celular a partir de um QR Code, e a equipe acompanha cada pedido em tempo real no painel.</li>
+                  <li>Integrado ao WhatsApp para avisar o cliente, a uma API de pagamento online, a uma API de mapas e a um serviço de hospedagem.</li>
+                  <li>Acesso separado por perfil (desenvolvedor, administrador e equipe), com login seguro e limites de uso por QR Code contra abuso.</li>
+                  <li>Monitoramento com métricas e logs, banco com migrations versionadas e QR Codes gerados em PDF para impressão.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a class="project-link" href="https://seuvalet.com" target="_blank" rel="noopener">Visitar projeto <span>↗</span></a>
+              <button class="project-toggle" type="button" aria-expanded="false" aria-controls="more-01">Ver mais <span aria-hidden="true">+</span></button>
+            </div>
           </div>
           <div class="project-visual valet-visual">
             <div class="mock-window">
@@ -194,7 +204,21 @@
             <h3>Atasfólio</h3>
             <p>Portfólio de itens de atas de registro de preços para compras públicas, com catálogo por categoria, carrinho, solicitação de orçamento e painel administrativo.</p>
             <div class="project-tech"><span>Next.js</span><span>TypeScript</span><span>Tailwind</span><span>Prisma</span><span>MySQL</span></div>
-            <a class="project-link" href="https://atasfolio.com.br" target="_blank" rel="noopener">Visitar projeto <span>↗</span></a>
+            <div class="project-more" id="more-02" inert>
+              <div>
+                <ul>
+                  <li>Catálogo público organizado por categorias, com busca e ordenação por preço.</li>
+                  <li>Carrinho por fornecedor: cada pedido reúne itens de uma única categoria e fica salvo no navegador.</li>
+                  <li>Solicitações de orçamento registradas no banco com numeração sequencial.</li>
+                  <li>Painel administrativo para gerenciar itens, fotos, contatos e status das solicitações, exportar relatórios e gerar orçamentos em PDF.</li>
+                  <li>Cada pedido guarda os dados do momento da solicitação, então mudanças posteriores não alteram o histórico.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a class="project-link" href="https://atasfolio.com.br" target="_blank" rel="noopener">Visitar projeto <span>↗</span></a>
+              <button class="project-toggle" type="button" aria-expanded="false" aria-controls="more-02">Ver mais <span aria-hidden="true">+</span></button>
+            </div>
           </div>
           <div class="project-badge"><span>R$</span><small>REGISTRO DE PREÇOS</small></div>
         </article>
@@ -206,7 +230,21 @@
             <h3>Trabalho de Graduação</h3>
             <p>Estudo Computacional de Otimização em Metodologias Utilizadas em Processos Industriais. Modela processos como grafos e combina análise estrutural com simulação de eventos discretos para achar o gargalo e dimensionar equipes. Trabalho de Graduação aprovado em banca na UNITAU em 17 de novembro de 2026.</p>
             <div class="project-tech"><span>TCC</span><span>Python</span><span>NetworkX</span><span>SimPy</span><span>Streamlit</span></div>
-            <a class="project-link" href="https://github.com/Pedrinif/TCC-ECOMUP" target="_blank" rel="noopener">Ver no GitHub <span>↗</span></a>
+            <div class="project-more" id="more-03" inert>
+              <div>
+                <ul>
+                  <li>Processos viram grafos direcionados e são analisados de duas formas: estrutural (caminho crítico e corte mínimo) e simulação de eventos discretos com intervalo de confiança de 95%.</li>
+                  <li>No recebimento de paletes, o modelo estimou 17 conferentes, exatamente o ponto em que a fila praticamente desaparece.</li>
+                  <li>Na alocação de trabalhadores, a busca gulosa chegou ao mesmo custo da busca exaustiva com 62 avaliações em vez de 577.</li>
+                  <li>Interface em Streamlit com grafo interativo e exportação para Excel, coberta por 28 testes automatizados.</li>
+                  <li>Feito em dupla com Miguel de Paulo Leite de Oliveira, com orientação do Prof. Me. Julio Cesar Gonçalves.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/Pedrinif/TCC-ECOMUP" target="_blank" rel="noopener">Ver no GitHub <span>↗</span></a>
+              <button class="project-toggle" type="button" aria-expanded="false" aria-controls="more-03">Ver mais <span aria-hidden="true">+</span></button>
+            </div>
           </div>
           <div class="project-badge"><span>G=(V,E)</span><small>OTIMIZAÇÃO</small></div>
         </article>
@@ -218,7 +256,21 @@
             <h3>SIGINT</h3>
             <p>Projeto de monitoramento e decodificação de sinais, com estrutura web e execução conteinerizada.</p>
             <div class="project-tech"><span>HTML</span><span>Web</span><span>Docker</span><span>JavaScript</span></div>
-            <a class="project-link" href="https://github.com/Pedrinif/SIGINT" target="_blank" rel="noopener">Ver no GitHub <span>↗</span></a>
+            <div class="project-more" id="more-04" inert>
+              <div>
+                <ul>
+                  <li>Simula a interceptação de transmissões de rádio codificadas e converte o sinal em texto legível.</li>
+                  <li>Usa programação dinâmica para recolocar os espaços entre as palavras (ex.: "EUSOUAMIGO" vira "EU SOU AMIGO").</li>
+                  <li>Validação híbrida: dicionário local e APIs externas quando a palavra não é conhecida.</li>
+                  <li>Arquitetura distribuída com fila de mensagens: um serviço recebe o sinal e workers decodificam em paralelo.</li>
+                  <li>Um score de integridade cai quando há ruído, e um painel web mostra tudo em tempo real.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/Pedrinif/SIGINT" target="_blank" rel="noopener">Ver no GitHub <span>↗</span></a>
+              <button class="project-toggle" type="button" aria-expanded="false" aria-controls="more-04">Ver mais <span aria-hidden="true">+</span></button>
+            </div>
           </div>
           <div class="project-badge radar"><span>◉</span><small>SIGNAL MONITOR</small></div>
         </article>
@@ -291,7 +343,7 @@
 
   <footer>
     <img src="assets/logo.png" alt="">
-    <span class="footer-sign">© <span id="year"></span> <b class="sig-name">Pedro <em>Lauria Nassif</em></b></span>
+    <span class="footer-sign">© <span id="year"></span> <b class="sig-name">Pedro Lauria <em>Nassif</em></b></span>
     <span class="footer-status"><i></i> SYSTEM ONLINE</span>
   </footer>
 
