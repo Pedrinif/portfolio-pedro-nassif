@@ -80,7 +80,7 @@ a{text-decoration:none;color:inherit}
 .certs-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding-bottom:16px;margin-bottom:20px;border-bottom:1px solid var(--line)}
 .certs-head h3{font-size:19px;letter-spacing:-.03em}
 .certs-head span{font:8px "Space Mono",monospace;color:#2eaeff;letter-spacing:.12em}
-.certs-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.certs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .cert-card{display:flex;flex-direction:column;gap:5px;padding:22px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(150deg,#0b111b,#080c13);transition:.3s}
 .cert-card:hover{transform:translateY(-4px);border-color:rgba(55,170,255,.35)}
 .cert-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px}
